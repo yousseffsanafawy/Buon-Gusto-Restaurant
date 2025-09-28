@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Buno Gusto</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap"
+            rel="stylesheet">
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Red+Rose:wght@300..700&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playwrite+AU+QLD:wght@100..400&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italianno&family=Tangerine:wght@400;700&display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <nav
+            class="navbar navbar-expand-lg bg-body-tertiary position-fixed top-0 z-3 w-100 ">
+            <div class="container-fluid d-xs-flex">
+                <img src="images/logocrop1.png" alt="logo"
+                    width="60px"
+                    height="60px" class="mx-1">
+                <img src="images/Logo2.png" alt="title" width="70px"
+                    height="30px" class="mx-1  ">
+                <div class="vr mx-3 d-sm-none d-none d-sm-block"></div>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo02"
+                    aria-controls="navbarTogglerDemo02"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse navbar"
+                    id="navbarTogglerDemo02">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-4">
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                aria-current="page" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">ABOUT US</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                MENU
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item"
+                                        href="#">PIZZA</a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">PASTA</a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">RISOTTO
+                                    </a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">DOLCI
+                                    </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+
+                            <a class="nav-link" href="#">Contact US</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2 searchbar"
+                            type="search"
+                            placeholder="Search" aria-label="Search" />
+                        <button
+                            class="btn btn-outline-success btnsearch"
+                            type="submit">Search</button>
+                        <button
+                            type="button"
+                            id="btnlogin"
+                            class="btn btn-outline-warning mx-2 me-3 btnlogin"
+                            data-bs-toggle="modal"
+                            data-bs-target="#exampleModal"
+                            data-bs-whatever="@login">Login</button>
+                        <div class="modal fade" id="exampleModal"
+                            tabindex="-1"
+                            aria-labelledby="exampleModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5"
+                                            id="exampleModalLabel">Login</h1>
+                                        <button type="button"
+                                            class="btn-close"
+                                            data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <form>
+                                            <div class="mb-3">
+                                                <label for="recipient-name"
+                                                    class="col-form-label">Email
+                                                    Adress:</label>
+                                                <input type="email"
+                                                    class="form-control"
+                                                    id="recipient-name">
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="Password"
+                                                    class="col-form-label">Password:</label>
+                                                <input type="password"
+                                                    class="form-control"
+                                                    id="Password">
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <div
+                                            class="group checkbox d-flex container-fluid w-100 justify-content-start align-items-center">
+                                            <input type="checkbox"
+                                                style="direction: ltr;"
+                                                class="mx-0 me-1">
+                                            <label for="checkbox"
+                                                style="direction: rtl; text-align: left;">
+                                                Remember me</label>
+                                        </div>
+                                        <button type="button"
+                                            class="btn col-12 text-white"
+                                            data-bs-submit="submit"
+                                            id="loginBtn"
+                                            style="background-color:#3c7565;">Login</button>
+                                        <button type="button"
+                                            class="btn col-12 text-dark"
+                                            style="border-color:#3c7565;"
+                                            data-bs-dismiss="modal">Close</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <section
+            class="section1 bg-black mt-5 vh-100 vh-sm-40 "
+            style="height:95vh; width:100%;">
+            <div id="carouselExampleCaptions"
+                class="carousel slide w-100 h-100 container-fluid position-relative">
+                <div class="carousel-inner w-100 h-100">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item  active position-relative">
+                        <img src="images/pizza.jpg"
+                            class="d-block w-100 h-100 object-fit-cover"
+                            alt="Pizza">
+                        <div
+                            class="d-none d-md-block position-absolute start-50 translate-middle-x text-center rounded shadow-lg p-3 "
+                            style="bottom:19%; width:700px; background:rgba(0,0,0,0.65); z-index:2; line-height:10px; border: 0.5px dotted #C9A646; border-radius:10px;">
+                            <h5 class="fw-bold"
+                                style="color:#C9A646; font-family:'Italianno', cursive; font-size:42px;">
+                                Pizza
+                            </h5>
+                            <p class="mb-0"
+                                style="color:#C9A646; font-family:'Tangerine', sans-serif; font-size:28px;">
+                                The original taste of Napolitane pizza
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item position-relative">
+                        <img src="images/pasta.jpg"
+                            class="d-block w-100 h-100 object-fit-cover"
+                            alt="Pasta">
+                        <div
+                            class="d-none d-md-block position-absolute start-50 translate-middle-x text-center rounded shadow-lg p-3"
+                            style="bottom:19%; width:700px; background:rgba(0,0,0,0.65); z-index:2; line-height:10px; border: 0.5px dotted #C9A646; border-radius:10px;">
+                            <h5 class="fw-bold"
+                                style="color:#C9A646; font-family:'Italianno', cursive; font-size:42px;">
+                                Pasta
+                            </h5>
+                            <p class="mb-0"
+                                style="color:#C9A646; font-family:'Tangerine', sans-serif; font-size:28px;">
+                                Homemade pasta with authentic Italian sauce
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item position-relative">
+                        <img src="images/risotto.jpg"
+                            class="d-block w-100 h-100 object-fit-cover"
+                            alt="Risotto">
+                        <div
+                            class="d-none d-md-block position-absolute start-50 translate-middle-x text-center rounded shadow-lg p-3"
+                            style="bottom:17%; width:700px; background:rgba(0,0,0,0.65); z-index:2; line-height:10px; border: 0.5px dotted #C9A646; border-radius:10px;">
+                            <h5 class="fw-bold"
+                                style="color:#C9A646; font-family:'Italianno', cursive; font-size:42px;">
+                                Risotto
+                            </h5>
+                            <p class="mb-0"
+                                style="color:#C9A646; font-family:'Tangerine', sans-serif; font-size:28px;">
+                                Creamy risotto cooked to perfection
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="carousel-item  position-relative">
+                        <img src="images/tramisue.jpg"
+                            class="d-block w-100 h-100 object-fit-cover"
+                            alt="Tiramisu">
+                        <div
+                            class="d-none d-md-block position-absolute start-50 translate-middle-x text-center rounded shadow-lg p-3 custom-caption"
+                            style="bottom:19%; width:700px; background:rgba(0,0,0,0.65); z-index:2; line-height:10px; border: 0.5px dotted #C9A646; border-radius:10px;">
+
+                            <h5 class="fw-bold"
+                                style="color:#C9A646; font-family:'Italianno', cursive; font-size:42px;">
+                                Tiramisu
+                            </h5>
+                            <p class="mb-0"
+                                style="color:#C9A646; font-family:'Tangerine', sans-serif; font-size:28px;">
+                                Classic Italian dessert with rich flavors
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Controls -->
+
+                <button class="carousel-control-prev" type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"
+                        aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                </button>
+
+            </div>
+            <aside
+                class="icons position-fixed end-0 gap-1 lh-2 fs-2 top-50 d-flex flex-column justify-content-between align-items-end me-lg-4 z-3  ">
+                <a class="nav-link social-icon" href="#"><i
+                        class="fa-brands fa-square-facebook"></i></a>
+                <a class="nav-link social-icon" href="#"><i
+                        class="fa-brands fa-square-instagram"></i></a>
+                <a class="nav-link social-icon" href="#"><i
+                        class="fa-brands fa-square-x-twitter"></i></a>
+                <a class="nav-link social-icon" href="#"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a class="nav-link social-icon" href="#"><i
+                        class="fa-brands fa-square-youtube"></i></a>
+            </aside>
+        </section>
+
+        <section class="section2 mt-0 border-bottom">
+            <div class="card">
+                <h5 class="card-header fs-1 fw-bold text-center py-4"
+                    style="font-family:'Italianno', cursive; color:#3c7565 ">Welcome
+                    To Our Resturant</h5>
+                <div class="card-body">
+                    <p class="card-text me-5"
+                        style="text-transform:capitalize;">We are delighted to
+                        have you here,
+                        where passion for Italian cuisine meets authentic
+                        flavors.
+                        From freshly baked pizzas to handmade desserts,
+                        every dish is crafted with love to bring you the
+                        true taste of Italy.
+                        Our ingredients are carefully selected to ensure the
+                        highest quality and freshness in every bite.
+                        Join us for a dining experience where tradition,
+                        and elegance come together beautifully.</p>
+                    <button class="learn-more">
+                        <span class="circle" aria-hidden="true">
+                            <span class="icon arrow"></span>
+                        </span>
+                        <span class="button-text">Learn More</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section id="menu" class="container my-5">
+            <h2 class="text-center mb-4"
+                style="font-family:'italianno', sans-serif; font-size:48px; color:#274d42;">
+                Menu
+            </h2>
+
+            <div class="accordion" id="menuAccordion">
+
+                <!-- Pizza -->
+                <div class="accordion-item"
+                    style="background-color:#f8fbf6; border:2px solid transparent; border-radius:12px; margin-bottom:10px;">
+                    <h2 class="accordion-header" id="headingPizza">
+                        <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapsePizza"
+                            aria-expanded="false" aria-controls="collapsePizza"
+                            style="background-color:#f8fbf6; font-weight:bold; font-family:'italianno', sans-serif; font-size:28px; letter-spacing:2px; color:#274d42;">
+                            Pizza
+                        </button>
+                    </h2>
+                    <div id="collapsePizza" class="accordion-collapse collapse"
+                        aria-labelledby="headingPizza"
+                        data-bs-parent="#menuAccordion"
+                        style="background-color:#f8fbf6; border-top:2px solid #d4af37;">
+                        <div class="accordion-body" style="color:#1e3a32;">
+                            <ul>
+                                <li>Margherita - Tomato, Mozzarella, Basil</li>
+                                <li>Pepperoni - Tomato, Mozzarella,
+                                    Pepperoni</li>
+                                <li>Quattro Formaggi - Mozzarella, Gorgonzola,
+                                    Parmesan, Ricotta</li>
+                                <li>Vegetariana - Tomato, Mozzarella, Seasonal
+                                    Vegetables</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="accordion-item"
+                    style="background-color:#f8fbf6; border:2px solid transparent; border-radius:12px; margin-bottom:10px;">
+                    <h2 class="accordion-header" id="headingPasta">
+                        <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapsePasta"
+                            aria-expanded="false" aria-controls="collapsePasta"
+                            style="background-color:#f8fbf6; font-weight:bold; font-family:'italianno', sans-serif; font-size:28px; letter-spacing:2px; color:#274d42;">
+                            Pasta
+                        </button>
+                    </h2>
+                    <div id="collapsePasta" class="accordion-collapse collapse"
+                        aria-labelledby="headingPasta"
+                        data-bs-parent="#menuAccordion"
+                        style="background-color:#f8fbf6; border-top:2px solid #d4af37;">
+                        <div class="accordion-body" style="color:#1e3a32;">
+                            <ul>
+                                <li>Spaghetti Carbonara - Pancetta, Egg,
+                                    Parmesan</li>
+                                <li>Lasagna - Layers of Pasta, Meat Sauce,
+                                    Béchamel</li>
+                                <li>Penne Arrabbiata - Spicy Tomato Sauce</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Dishes -->
+                <div class="accordion-item"
+                    style="background-color:#f8fbf6; border:2px solid transparent; border-radius:12px; margin-bottom:10px;">
+                    <h2 class="accordion-header" id="headingMain">
+                        <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseMain"
+                            aria-expanded="false" aria-controls="collapseMain"
+                            style="background-color:#f8fbf6; font-weight:bold; font-family:'italianno', sans-serif; font-size:28px; letter-spacing:2px; color:#274d42;">
+                            Main Dishes
+                        </button>
+                    </h2>
+                    <div id="collapseMain" class="accordion-collapse collapse"
+                        aria-labelledby="headingMain"
+                        data-bs-parent="#menuAccordion"
+                        style="background-color:#f8fbf6; border-top:2px solid #d4af37;">
+                        <div class="accordion-body" style="color:#1e3a32;">
+                            <ul>
+                                <li>Grilled Salmon - Lemon Butter Sauce</li>
+                                <li>Chicken Parmesan - Breaded Chicken, Tomato
+                                    Sauce, Mozzarella</li>
+                                <li>Beef Steak - Grilled to Perfection with
+                                    Sides</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="accordion-item"
+                    style="background-color:#f8fbf6; border:2px solid transparent; border-radius:12px;">
+                    <h2 class="accordion-header" id="headingDessert">
+                        <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseDessert"
+                            aria-expanded="false"
+                            aria-controls="collapseDessert"
+                            style="background-color:#f8fbf6; font-weight:bold; font-family:'italianno', sans-serif; font-size:28px; letter-spacing:2px; color:#274d42;">
+                            Desserts
+                        </button>
+                    </h2>
+                    <div id="collapseDessert"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingDessert"
+                        data-bs-parent="#menuAccordion"
+                        style="background-color:#f8fbf6; border-top:2px solid #d4af37;">
+                        <div class="accordion-body" style="color:#1e3a32;">
+                            <ul>
+                                <li>Tiramisu - Classic Coffee-Flavored
+                                    Dessert</li>
+                                <li>Panna Cotta - Creamy Italian Pudding</li>
+                                <li>Gelato - Assorted Flavors</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section4 container my-5">
+            <div class="title-sec4 border-bottom text-center mb-4">
+                <h2 class="fw-bold border-top pt-4 fs-1"
+                    style="font-family: 'Italianno', cursive; color:#3c7565; letter-spacing:2px; word-spacing:3px;">
+                    Chef’s Suggestion Dish of the Day
+                </h2>
+            </div>
+
+            <div class="input-group mb-3" style="max-width:700px; margin:auto;">
+                <span class="input-group-text fw-bold"
+                    style="background:#fffaf3; border:2px solid #3c7565; border-radius:12px 0 0 12px; color:#3c7565;">
+                    Dish:
+                </span>
+                <input type="text" class="form-control text-center shadow-sm"
+                    style="background:#fffaf3; border:2px solid #3c7565; border-left:none; border-radius:0 12px 12px 0; font-size:18px; color:#444;"
+                    placeholder="Write today’s dish">
+            </div>
+
+            <div class="d-flex justify-content-center">
+                <div class="btn-group" role="group">
+                    <button type="button"
+                        class="btn fw-bold text-white"
+                        id="showMessageBtn"
+                        style="background:#3c7565; border:none; border-radius:8px 0 0 8px; min-width:180px;"
+                        data-bs-toggle="modal"
+                        data-bs-target="#Modal2">
+                        Show Today’s Dish
+                    </button>
+
+                    <div id="sideMessage"
+                        class="align-items-center justify-content-center fw-semibold"
+                        style="display:none; min-width:180px; background:#fff8f0; border:1px solid #c9a646; border-left:none; border-radius:0 8px 8px 0; color:#2c3e50; padding:10px;">
+                        🍽️ Order is on the way!
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal -->
+            <div class="modal fade" id="Modal2" tabindex="-1"
+                aria-labelledby="exampleModalLabel2" aria-hidden="true">
+                <div class="modal-dialog "
+                    style="background:#fff8f0; border:2px solid #c9a646; border-radius:10px; font-size:14px; color:#2c3e50;">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title fs-5"
+                                id="exampleModalLabel2">Restaurant</h2>
+                            <button type="button" class="btn-close"
+                                data-bs-dismiss="modal"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            🍝 Today’s Special: Risotto alla Milanese
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn col-12"
+                                style="background:#c9a646;"
+                                data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section5 container my-5">
+            <div class="title-sec4 border-bottom text-center mb-4">
+                <h2 class="fw-bold border-top pt-4 fs-1"
+                    style="font-family: 'Italianno', cursive; color:#3c7565; letter-spacing:3px; word-spacing:5px">
+                    Customize Your Order
+                </h2>
+            </div>
+
+            <div class="input-group mb-3" style="max-width:700px; margin:auto;">
+                <span class="input-group-text fw-bold"
+                    style="background:#fffaf3; border:2px solid #3c7565; border-radius:12px 0 0 12px; color:#3c7565;">
+                    Order:
+                </span>
+                <input type="text" class="form-control text-center shadow-sm"
+                    style="background:#fffaf3; border:2px solid #3c7565; border-left:none; border-radius:0 12px 12px 0; font-size:18px; color:#444;"
+                    placeholder="Add your ingredients">
+            </div>
+
+            <div class="d-flex justify-content-center">
+                <div class="btn-group" role="group">
+                    <button type="button"
+                        class="btn fw-bold text-white"
+                        id="addOrderBtn"
+                        style="background:#3c7565; border:none; border-radius:8px 0 0 8px; min-width:180px;"
+                        data-bs-toggle="modal"
+                        data-bs-target="#Modal3">
+                        Add to Order
+                    </button>
+
+                    <div id="orderMessage"
+                        class="align-items-center justify-content-center fw-semibold"
+                        style="display:none; min-width:180px; background:#fff8f0; border:1px solid #c9a646; border-left:none; border-radius:0 8px 8px 0; color:#2c3e50; padding:10px;">
+                        🍽️ Order is Delivered!
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal -->
+            <div class="modal fade" id="Modal3" tabindex="-1"
+                aria-labelledby="orderModalLabel3" aria-hidden="true">
+                <div class="modal-dialog"
+                    style="background:#fff8f0; border:2px solid #c9a646; border-radius:10px; font-size:14px; color:#2c3e50;">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title fs-5"
+                                id="orderModalLabel3">Restaurant</h2>
+                            <button type="button" class="btn-close"
+                                data-bs-dismiss="modal"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            🍽️ Your Order Is on Your Way
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn col-12"
+                                style="background:#c9a646;"
+                                data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section6 my-3 w-100"
+            style=" height:50vh;background-image:url(images/lastbackteest.jpg); background-size:cover; background-position:center; background-attachment:fixed;">
+            <div class="overlay w-100 h-100"
+                style="background-color:rgba(60,117,101,0.15);">
+            </div>
+        </section>
+
+        <section class="section7 w-100" style="min-height: 100vh;">
+            <div class="title-sec4 border-bottom text-center mb-4 w-100"
+                style="background-color: #f8fbf6;">
+                <h2 class="fw-bold border-top pt-4 fs-1 me-2"
+                    style="font-family: 'Italianno', cursive; color:#3c7565; word-spacing:5px; letter-spacing:2px;">
+                    __-- Popular Dishes In Restaurant--__
+                </h2>
+            </div>
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/pizza-sec7.jpg"
+                                class="card-img-top"
+                                alt="Pizza">
+                            <div class="card-body">
+                                <h5 class="card-title">Neapolitan Pizza</h5>
+                                <p class="card-text">Authentic pizza with fresh
+                                    mozzarella, basil, and San Marzano tomatoes.
+                                    Crispy crust rich tomato sauce.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto btncard">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/pastasec7.jpg"
+                                class="card-img-top"
+                                alt="Pasta">
+                            <div class="card-body">
+                                <h5 class="card-title">Homemade Pasta</h5>
+                                <p class="card-text">Delicious handmade pasta
+                                    served with classic Italian sauces and
+                                    freshly grated parmesan.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/rissoto-sec7.jpg"
+                                class="card-img-top"
+                                alt="Risotto">
+                            <div class="card-body">
+                                <h5 class="card-title">Risotto alla
+                                    Milanese</h5>
+                                <p class="card-text">Creamy saffron risotto
+                                    cooked to perfection with tender grains and
+                                    rich flavor.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/salad-sec7.jpg"
+                                class="card-img-top"
+                                alt="Salad">
+                            <div class="card-body">
+                                <h5 class="card-title">Garden Salad</h5>
+                                <p class="card-text">Fresh seasonal greens, ripe
+                                    tomatoes, olives, and a light balsamic
+                                    dressing.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/soup-sec7.jpg" class="card-img-top"
+                                alt="Soup">
+                            <div class="card-body">
+                                <h5 class="card-title">Minestrone Soup</h5>
+                                <p class="card-text">Hearty Italian vegetable
+                                    soup with beans, pasta, and aromatic herbs.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/tomato-sec7.jpg"
+                                class="card-img-top"
+                                alt="tomato">
+                            <div class="card-body">
+                                <h5 class="card-title">Classic Tiramisu</h5>
+                                <p class="card-text">Traditional Italian dessert
+                                    with layers of mascarpone cream and
+                                    espresso-soaked ladyfingers.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/bshamel-sec7.jpg"
+                                class="card-img-top"
+                                alt="Tiramisu">
+                            <div class="card-body">
+                                <h5 class="card-title">Lasagna</h5>
+                                <p class="card-text">Layers of pasta, ricotta,
+                                    meat sauce, and cheese baked to golden
+                                    perfection.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto ">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/tramisue-sec7.jpg"
+                                class="card-img-top"
+                                alt="Tiramisu">
+                            <div class="card-body">
+                                <h5 class="card-title">Classic Tiramisu</h5>
+                                <p class="card-text">Traditional Italian dessert
+                                    with layers of mascarpone cream and
+                                    espresso-soaked ladyfingers.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="col-md-4 col-sm-6 col-12">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/coffee-sec7.jpg"
+                                class="card-img-top"
+                                alt="Tiramisu">
+                            <div class="card-body">
+                                <h5 class="card-title">Cappuccino</h5>
+                                <p class="card-text">Rich Italian cappuccino
+                                    with frothy milk and delicate latte art,
+                                    perfect to start your day.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-success col-12 mt-auto ">Order
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section8 my-5 w-100"
+            style=" height:50vh;background-image:url(images/backtest.jpg); background-size:cover; background-position:center; background-attachment:fixed;">
+            <div class="overlay w-100 h-100"
+                style="background-color:rgba(60,117,101,0.15);">
+            </div>
+        </section>
+
+        <section class="section9 w-100" style="min-height:90vh;">
+            <div class="title-sec4 border-bottom text-center mb-4 w-100"
+                style="background-color: #f8fbf6;">
+                <h2 class="fw-bold border-top pt-4 fs-1 me-2"
+                    style="font-family: 'Italianno', cursive; color:#3c7565; word-spacing:10px; letter-spacing:2px;">
+                    __-- Top Dishes Of The Week --__
+                </h2>
+            </div>
+
+            <div class="container h-80">
+                <div class="row">
+                    <div class="col-md-4 col-sm-6 col-12 card-shrink">
+                        <div class="card shadow-sm mt-4 "
+                            style="background-image: url(images/sec9\ \(5\).jpg); height:65vh; border:0.5px solid #c9a646; outline:0.5px solid #3c7565; outline-offset:1px; background-position:center; background-size:cover; border-radius:12px 12px 0 0;"
+                            alt="pizza">
+                            <div
+                                style="position:absolute; top:0; left:0; width:100%; height:100%; background-color: rgba(128,128,0,0.25);">
+                            </div>
+                            <div class="card-body position-relative z-index:2">
+                                <div
+                                    class="card position-absolute bottom-0 start-0 text-white p-3 border-none z-index:2"
+                                    style="background: none; border-top:none;">
+                                    <div class="card-body z-index:2">
+                                        <img
+                                            src="images/sec9-pizza-Photoroom.png"
+                                            alt="pizza"
+                                            class="card-img-top w-50 h-50 mx-xs-auto"
+                                            style="border-radius:50%; border:0.25px dotted #c9a646;">
+                                        <br>
+
+                                        <h5
+                                            class="card-title shadow-lg ms-1">Margherita
+                                            Pizza</h5>
+                                        <p
+                                            class="card-text shadow-lg ms-1 ">lassic
+                                            Italian pizza with fresh mozzarella,
+                                            tomato sauce, and basil.
+                                        </p>
+                                        <button class="btn"
+                                            style="background-color:#c9a646; color:#fff; border-radius:50px; cursor:pointer; z-index:2 ;font-family:'aladin', cursive;">View
+                                            Recipe</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-md-4 col-sm-6 col-12 card-shrink">
+                        <div class="card shadow-sm mt-4"
+                            style="background-image: url(images/sec9\ \(5\).jpg); height:65vh; border:0.5px solid #c9a646; outline:0.5px solid #3c7565; outline-offset:1px; background-position:center; background-size:cover; border-radius:12px 12px 0 0; position:relative;"
+                            alt="pizza">
+                            <div
+                                style="position:absolute; top:0; left:0; width:100%; height:100%; background-color: rgba(128,128,0,0.25);">
+                            </div>
+                            <div class="card-body position-relative z-index:2">
+                                <div
+                                    class="card position-absolute bottom-0 start-0 text-white p-3 border-none z-index:2"
+                                    style="background: none; border-top:none;">
+                                    <div class="card-body z-index:2">
+                                        <img
+                                            src="images/sec9-pasta.png"
+                                            alt="pizza"
+                                            class="card-img-top w-50 h-50 mx-xs-auto"
+                                            style="border-radius:50%; border:0.25px dotted #c9a646;">
+                                        <br>
+                                        <h5
+                                            class="card-title shadow-lg ms-1">Spaghetti
+                                            Carbonara</h5>
+                                        <p
+                                            class="card-text shadow-lg ms-1 ">Creamy
+                                            spaghetti with pancetta, pecorino
+                                            cheese, and eggs.
+                                        </p>
+                                        <button class="btn"
+                                            style="background-color:#c9a646; color:#fff; border-radius:50px; cursor:pointer; z-index:2 ;font-family:'aladin', cursive;">View
+                                            Recipe</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-md-4 col-sm-6 col-12 card-shrink d-block">
+                        <div class="card shadow-sm mt-4"
+                            style="background-image: url(images/sec9\ \(5\).jpg); height:65vh; border:0.5px solid #c9a646; outline:0.5px solid #3c7565; outline-offset:1px; background-position:center; background-size:cover; border-radius:12px 12px 0 0; position:relative;"
+                            alt="pizza">
+                            <div
+                                style="position:absolute; top:0; left:0; width:100%; height:100%; background-color: rgba(128,128,0,0.25);">
+                            </div>
+                            <div class="card-body position-relative z-index:2 ">
+                                <div
+                                    class="card position-absolute bottom-0 start-0 text-white p-3  z-index:2"
+                                    style="background: none; border-top:none;">
+                                    <div class="card-body z-index:2">
+                                        <img
+                                            src="images/sec-9-dessert.png"
+                                            alt="pizza"
+                                            class="card-img-top w-50 h-50 mx-xs-auto"
+                                            style="border-radius:50%; border:0.25px dotted #c9a646;">
+                                        <br>
+                                        <h5
+                                            class="card-title shadow-lg ms-1">
+                                            Tiramisu</h5>
+                                        <p
+                                            class="card-text shadow-lg ms-1 ">Classic
+                                            Italian dessert with mascarpone,
+                                            espresso-soaked ladyfingers, and
+                                            cocoa powder.
+                                        </p>
+                                        <button class="btn"
+                                            style="background-color:#c9a646; color:#fff; border-radius:50px; cursor:pointer; z-index:2 ;font-family:'aladin', cursive;">View
+                                            Recipe</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section10 w-100 mt-4" style="min-height:90vh;">
+            <div class="title-sec10 border-bottom text-center mb-4 w-100"
+                style="background-color: #f8fbf6;">
+                <h2 class="fw-bold border-top pt-4 fs-1 me-2"
+                    style="font-family: 'Italianno', cursive; color:#3c7565; word-spacing:10px; letter-spacing:2px;">
+                    __-- Our Latest News --__
+                </h2>
+            </div>
+
+            <div class="container w-100 mt-5">
+                <div class="column mb-5">
+                    <div class="row align-items-center mb-5 shadow-sm news"
+                        style=" border: 0.5px solid #465a54; outline-offset:1px;">
+
+                        <!-- Left Text -->
+                        <div
+                            class="left col-md-6 col-12 p-3 order-2 order-md-1">
+                            <h5 class="fw-bold mt-4 mb-2"
+                                style="color:black; font-size:42px; font-family: 'Italianno', cursive; word-spacing:5px; letter-spacing:2px;">
+                                Weekend Pizza Special
+                            </h5>
+                            <h6 class="fw-bold mb-2"
+                                style="font-family:Verdana, Geneva, Tahoma, sans-serif; font-size:12px; color:#3c7565">
+                                Date: Fri, May 26th 2025
+                            </h6>
+
+                            <div class="progress w-50 mb-3" role="progressbar"
+                                aria-label="Animated striped example"
+                                aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div
+                                    class="progress-bar progress-bar-striped progress-bar-animated"
+                                    style="width: 100%; background-color:#3c7565">
+                                </div>
+                            </div>
+
+                            <p class="mb-3" style="line-height:1.6;">
+                                "Every weekend, our chefs bring you an authentic
+                                taste of Naples with our handcrafted
+                                Neapolitan pizza. Prepared with San Marzano
+                                tomatoes, fresh mozzarella, and aromatic basil,
+                                this dish celebrates tradition and flavor. Each
+                                pizza is baked in our stone oven, giving it
+                                the perfect crisp yet soft texture. Join us to
+                                experience a meal that combines passion,
+                                freshness, and authenticity — only available on
+                                weekends."
+                            </p>
+
+                            <div class="d-flex gap-2 mb-3">
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-tag me-1"></i> Get
+                                    Offer
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-pizza-slice me-1"></i>
+                                    Order Now
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-circle-info me-1"></i>
+                                    Details
+                                </button>
+                            </div>
+                        </div>
+
+                        <div
+                            class="right col-md-6 col-12 p-0 order-1 order-md-2 imgdiv"
+                            style="overflow: hidden;">
+                            <img src="images/sec10-1-1.jpg" alt="pizza"
+                                class="w-100 img1"
+                                style="object-fit:cover; min-height:100px;">
+                        </div>
+                    </div>
+
+                    <!-- 2nd -->
+                    <div class="row align-items-center mb-5 shadow-sm news"
+                        style=" border: 0.5px solid #465a54; outline-offset:1px;">
+
+                        <!-- Left Text -->
+                        <div
+                            class="left col-md-6 col-12 p-3 order-2 order-md-2">
+                            <h5 class="fw-bold mt-4 mb-2"
+                                style="color:black; font-size:42px; font-family: 'Italianno', cursive; word-spacing:5px; letter-spacing:2px;">
+                                New Risotto On The Menu
+                            </h5>
+                            <h6 class="fw-bold mb-2"
+                                style="font-family:Verdana, Geneva, Tahoma, sans-serif; font-size:12px; color:#3c7565">
+                                Date: Tue, Jul 01st 2025 • New
+                            </h6>
+
+                            <div class="progress w-50 mb-3" role="progressbar"
+                                aria-label="Animated striped example"
+                                aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div
+                                    class="progress-bar progress-bar-striped progress-bar-animated"
+                                    style="width: 100%; background-color:#3c7565">
+                                </div>
+                            </div>
+
+                            <p class="mb-3" style="line-height:1.6;">
+                                "We’re proud to introduce a new highlight to our menu — creamy saffron risotto. Cooked slowly with parmesan and fresh seasonal mushrooms, this dish is designed to comfort and impress at the same time. Every bite carries the richness of authentic Italian cooking and the freshness of handpicked ingredients. Whether you’re a long-time guest or visiting us for the first time, this new dish is a must-try."
+                            </p>
+
+                            <div class="d-flex gap-2 mb-3">
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-utensils me-1"></i>
+                                    Try It
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-chair me-1"></i> Order
+                                    For Table
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-book-open me-1"></i>
+                                    Recipe
+                                </button>
+                            </div>
+
+                        </div>
+
+                        <div
+                            class="right col-md-6 col-12 p-0 order-1 order-md-1 imgdiv"
+                            style="overflow: hidden;">
+                            <img src="images/sec10-2-2.jpg" alt="pizza"
+                                class="w-100 img2"
+                                style="object-fit:cover; min-height:100px;">
+                        </div>
+                    </div>
+                    <!-- 3rd -->
+                    <div class="row align-items-center mb-5 shadow-sm news"
+                        style=" border: 0.5px solid #465a54; outline-offset:1px;">
+
+                        <!-- Left Text -->
+                        <div
+                            class="left col-md-6 col-12 p-3 order-2 order-md-1">
+                            <h5 class="fw-bold mt-4 mb-2"
+                                style="color:black; font-size:42px; font-family: 'Italianno', cursive; word-spacing:5px; letter-spacing:2px;">
+                                Live Music Night
+                            </h5>
+                            <h6 class="fw-bold mb-2"
+                                style="font-family:Verdana, Geneva, Tahoma, sans-serif; font-size:12px; color:#3c7565">
+                                Date: Fri, Jun 06th 2025 • Live Event
+                            </h6>
+
+                            <div class="progress w-50 mb-3" role="progressbar"
+                                aria-label="Animated striped example"
+                                aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div
+                                    class="progress-bar progress-bar-striped progress-bar-animated"
+                                    style="width: 100%; background-color:#3c7565">
+                                </div>
+                            </div>
+
+                            <p class="mb-3" style="line-height:1.6;">
+                                "Our restaurant is not just about food, it’s about experiences. On June 6th, we invite you to a night filled with delicious Italian cuisine and live music featuring soulful guitar and smooth saxophone. Surrounded by warm lights and an elegant ambiance, you’ll enjoy an evening that blends great taste with great sounds. Make sure to reserve your table early for this unforgettable night."
+                            </p>
+
+                            <div class="d-flex gap-2 mb-3">
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i
+                                        class="fa-solid fa-calendar-plus me-1"></i>
+                                    Book a Table
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i
+                                        class="fa-solid fa-user-friends me-1"></i>
+                                    Invite Friends
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-info-circle me-1"></i>
+                                    Event Info
+                                </button>
+                            </div>
+                        </div>
+
+                        <div
+                            class="right col-md-6 col-12 p-0 order-1 order-md-2 imgdiv"
+                            style="overflow: hidden;">
+                            <img src="images/sec10-3.jpg" alt="pizza"
+                                class="w-100 img3"
+                                style="object-fit:cover; min-height:100px;">
+                        </div>
+                    </div>
+                    <!-- 4th -->
+                    <div class="row align-items-center mb-4 shadow-sm news"
+                        style=" border: 0.5px solid #465a54; outline-offset:1px;">
+
+                        <!-- Left Text -->
+                        <div
+                            class="left col-md-6 col-12 p-3 order-2 order-md-2">
+                            <h5 class="fw-bold mt-4 mb-2"
+                                style="color:black; font-size:42px; font-family: 'Italianno', cursive; word-spacing:5px; letter-spacing:2px;">
+                                Chef’s Secret: Dough Tips
+                            </h5>
+                            <h6 class="fw-bold mb-2"
+                                style="font-family:Verdana, Geneva, Tahoma, sans-serif; font-size:12px; color:#3c7565">
+                                Date: Wed, Jul 10th 2025 • Blog
+                            </h6>
+
+                            <div class="progress w-50 mb-3" role="progressbar"
+                                aria-label="Animated striped example"
+                                aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div
+                                    class="progress-bar progress-bar-striped progress-bar-animated"
+                                    style="width: 100%; background-color:#3c7565">
+                                </div>
+                            </div>
+
+                            <p class="mb-3" style="line-height:1.6;">
+                                "Behind every great pizza is a perfectly balanced dough. Our chef shares insights into the craft of dough-making — from using natural yeast to allowing slow fermentation that enhances both texture and flavor. Discover how simple ingredients like flour, water, and olive oil can turn into the foundation of our signature pizzas. Stay tuned for more culinary tips directly from our kitchen to your home."
+                            </p>
+
+                            <div class="d-flex gap-2 mb-3">
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-book-open me-1"></i>
+                                    Read Blog
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-play-circle me-1"></i>
+                                    Watch Video
+                                </button>
+                                <button type="button"
+                                    class="btn btn-outline-success">
+                                    <i class="fa-solid fa-bookmark me-1"></i>
+                                    Save Recipe
+                                </button>
+                            </div>
+                        </div>
+
+                        <div
+                            class="right col-md-6 col-12 p-0 order-1 order-md-1 imgdiv"
+                            style="overflow: hidden;">
+                            <img src="images/sec10-4-4-4.jpg" alt="pizza"
+                                class="w-100 img4"
+                                style="object-fit:cover; min-height:100px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section11 py-5" style="background:#f8fbf6;">
+            <div class="title-sec10 border-bottom text-center mb-4 w-100">
+                <h2 class="fw-bold border-top pt-4 fs-1 me-2"
+                    style="font-family: 'Italianno', cursive; color:#3c7565; word-spacing:10px; letter-spacing:2px;">
+                    __-- Follow Us On Social Media --__
+                </h2>
+            </div>
+
+            <div class="container">
+                <div class="row g-4 justify-content-center">
+
+                    <!-- WhatsApp -->
+                    <div class="col-12 col-md-3">
+                        <div
+                            class="card text-center shadow-sm border-0 h-100 social-card"
+                            style="border:2px solid #3c7565; border-radius:12px;">
+                            <div class="card-body">
+                                <div class="icon mb-3">
+                                    <i class="fab fa-whatsapp fa-4x"
+                                        style="color:#25d366;"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2"
+                                    style="color:#3c7565;">WhatsApp</h5>
+                                <a href="#"
+                                    class="btn btn-outline-success rounded-pill px-4 social-btn whatsapp-btn">
+                                    Chat Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Instagram -->
+                    <div class="col-12 col-md-3">
+                        <div
+                            class="card text-center shadow-sm border-0 h-100 social-card"
+                            style="border:2px solid #3c7565; border-radius:12px;">
+                            <div class="card-body">
+                                <div class="icon mb-3">
+                                    <i class="fab fa-instagram fa-4x"
+                                        style="color:#e1306c;"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2"
+                                    style="color:#3c7565;">Instagram</h5>
+                                <a href="#"
+                                    class="btn btn-outline-success rounded-pill px-4 social-btn instagram-btn">
+                                    Follow
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn -->
+                    <div class="col-12 col-md-3">
+                        <div
+                            class="card text-center shadow-sm border-0 h-100 social-card"
+                            style="border:2px solid #3c7565; border-radius:12px;">
+                            <div class="card-body">
+                                <div class="icon mb-3">
+                                    <i class="fab fa-linkedin fa-4x"
+                                        style="color:#0a66c2;"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2"
+                                    style="color:#3c7565;">LinkedIn</h5>
+                                <a href="#"
+                                    class="btn btn-outline-success rounded-pill px-4 social-btn linkedin-btn">
+                                    Connect
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Twitter -->
+                    <div class="col-12 col-md-3">
+                        <div
+                            class="card text-center shadow-sm border-0 h-100 social-card"
+                            style="border:1px solid #3c7565; border-radius:12px;">
+                            <div class="card-body">
+                                <div class="icon mb-3">
+                                    <i class="fab fa-x-twitter fa-4x"
+                                        style="color:#000;"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2"
+                                    style="color:#3c7565;">Twitter</h5>
+                                <a href="#"
+                                    class="btn btn-outline-success rounded-pill px-4 social-btn x-btn">
+                                    Tweet
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-light py-4"
+            style="min-height: 400px; background-color: #051710;">
+            <div class="container">
+                <hr class="my-4" style="background-color: #c9a646a7 ;">
+                <div class="row">
+
+                    <!-- Contacts -->
+                    <div class="col-12 col-md-4 innertext2">
+                        <img src="images/logo.png" alt="logo"
+                            style="max-width:100px; display:block; margin: 0 auto;">
+                        <div class="innertext text-center"
+                            style=" padding-bottom:15px; padding-top:5px;">
+                            <h5>Contacts</h5>
+                            <address class="d-flex flex-column text-center"
+                                style="gap:10px; margin:0;">
+                                <a href="tel:+20128549933"
+                                    style="color:#cac9c9;">Tel: +20128549933</a>
+                                <a href="#" style="color:#cac9c9;">Fax:
+                                    123-456-789</a>
+                                <a href="mailto:yossanafawy@gmail.com"
+                                    style="color:#cac9c9;">Email:
+                                    yossanafawy</a>
+                            </address>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-12 col-md-4 innertext2">
+                        <img src="images/logo2foot.png" alt="logo"
+                            style="max-width:100px; display:block; margin: 0 auto;">
+                        <div class="innertext text-center"
+                            style=" padding-bottom:15px; padding-top:5px;">
+                            <h5>Quick Links</h5>
+                            <nav class="d-flex flex-column text-center"
+                                style="gap:10px;">
+                                <a href="#" style="color:#cac9c9;">Home</a>
+                                <a href="#" style="color:#cac9c9;">About</a>
+                                <a href="#" style="color:#cac9c9;">Contact</a>
+                            </nav>
+                        </div>
+                    </div>
+
+                    <!-- Menu -->
+                    <div class="col-12 col-md-4 innertext2">
+                        <img src="images/qrcode.png" alt="logo " class="my-1"
+                            style="max-width:80px; display:block; margin: 0 auto; border:2px solid #c9a646a7;">
+                        <div class=" innertext2 text-center"
+                            style=" padding-top:15px; padding-bottom:15px;">
+                            <h5>Menu</h5>
+                            <ul class="list-unstyled text-center"
+                                style="gap:10px; display:flex; flex-direction:column;">
+                                <li><a href="#" style="color:#cac9c9;">Scan QR
+                                        Code</a></li>
+                                <li><a href="#" style="color:#cac9c9;">All Taxes
+                                        Included</a></li>
+                                <li><a href="#" style="color:#cac9c9;">Other
+                                        Services</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <hr style="background-color: #c9a646a7 ;">
+
+                <div class="text-center mt-3">
+                    <img src="images/footer.jpg" alt="logo"
+                        class="img-fluid mb-2"
+                        style="max-width:100px;">
+                    <p class="mb-0" style="color:#cac9c9;">&copy; 2025 All
+                        Rights Reserved By YoussefSanafawy</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/script.js"></script>
+
+    </body>
+</html>
